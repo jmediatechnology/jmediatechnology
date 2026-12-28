@@ -2,6 +2,6 @@ I'm **Julian Sawicki** — Backend / Full-Stack Developer building web apps and 
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,symfony,mysql,javascript,typescript,react,aws,python,ai,haskell" />
+    <img src="https://skillicons.dev/icons?i=php,symfony,mysql,javascript,typescript,react,aws,python,haskell" />
   </a>
 </p>
